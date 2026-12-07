@@ -17,7 +17,7 @@
  */
 
 // 👉 Put your Google Drive link or file ID here:
-export const RESUME_DRIVE_LINK = "https://drive.google.com/file/d/1DTzkIEsWZtKZXyA5Stlnj4bi6V2BxYRm/view?usp=drive_link";
+export const RESUME_DRIVE_LINK = "https://drive.google.com/file/d/1RWTpQ1Lb9V-TJa8VI1o3CEX8inhXyxz1/view?usp=drive_link";
 
 // File name used when downloading the resume
 export const RESUME_FILE_NAME = "Tanvi_Madani_Resume";
